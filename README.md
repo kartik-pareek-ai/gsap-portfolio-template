@@ -58,12 +58,9 @@ Cards use `aspect-ratio: 389/193` (~2:1). PNG or SVG both work. Keep text inside
 ```
 ├── index.html                  # The portfolio (default entrypoint)
 ├── resume.html                 # Resume stub page
-├── original.html               # Pristine GSAP x Webflow showcase (reference)
-├── Gsap X Webflow.html         # Original exported source
 ├── Gsap X Webflow_files/       # Fonts, plugins, video, textures (local, offline-ready)
 ├── assets/                     # Favicon, OG image, tech icons
-├── Project Images/             # Project card artwork (SVG banners + screenshots)
-└── scratch/                    # Dev scratch files (safe to delete)
+└── Project Images/             # Project card artwork (SVG banners + screenshots)
 ```
 
 ## Credits
